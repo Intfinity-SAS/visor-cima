@@ -29,6 +29,8 @@
   .card.new { animation:arrive .5s ease-out; }
   @keyframes arrive { from { opacity:0; transform:translateY(8px); } }
   footer { text-align:center; color:var(--dim); font-size:13px; padding:0 16px 28px; }
+  footer .powered { display:block; margin-top:10px; font-size:11px; color:var(--dim); opacity:.6; text-decoration:none; letter-spacing:.02em; }
+  footer .powered:hover { opacity:1; text-decoration:underline; }
   footer img { width:40px; height:40px; border-radius:10px; background:#fff; object-fit:cover; display:block; margin:0 auto 6px; }
   #grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:10px; padding:12px 16px 32px; }
   .card { background:var(--card); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; }
@@ -65,7 +67,7 @@
   </div>
 </header>
 <main id="grid"></main>
-<footer><img src="logo.jpg" alt="">Gracias por visitar La Cima de la 13</footer>
+<footer><img src="logo.jpg" alt="">Gracias por visitar La Cima de la 13<a class="powered" href="https://intfinity.co" target="_blank" rel="noopener">Powered by Intfinity</a></footer>
 
 <div class="over" id="photo"><button class="close" data-close>Cerrar</button><img class="big" alt=""><div class="hint zoomhint">Pellizca o toca dos veces para acercar</div></div>
 <div class="over" id="pano"><button class="close" data-close>Cerrar</button><canvas></canvas>
